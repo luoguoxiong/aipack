@@ -11,6 +11,7 @@
     "cli:dev": "tsx packages/cli/src/bin.ts",
     "example:deepseek": "tsx examples/deepseek.ts",
     "example:agent-memory": "tsx examples/agent-memory.ts",
+    "example:battle-training": "tsx examples/battle-training.ts",
     "example:compression": "tsx examples/compression-demo.ts",
     "example:permission": "tsx examples/permission-approval.ts",
     "example:mcp": "tsx examples/mcp-client.ts",
